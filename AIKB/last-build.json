@@ -47,7 +47,7 @@
       "view": "donate.hbs",
       "buildTo": "./docs/donate.html",
       "ok": true,
-      "hash": "1e01be86ba09ce086522dd30299944d273bbeea9",
+      "hash": "f7ad754eeae1b03ad87cce263b23c809a6af2595",
       "id": "donate",
       "canonical": null,
       "markdown": null,
